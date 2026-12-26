@@ -50,7 +50,7 @@ Define repos in your `HEARTBEAT.md`:
 
 ```markdown
 ## Issue Patrol
-REPOS="Yesterday-AI/agentic-foundation Yesterday-AI/experts Yesterday-AI/clawrag Yesterday-AI/company-orga Yesterday-AI/blueprints"
+REPOS="Yesterday-AI/agentic-foundation Yesterday-AI/experts Yesterday-AI/company-orga Yesterday-AI/blueprints"
 ```
 
 ### 2. Deploy the Patrol Script
@@ -68,7 +68,7 @@ First run creates the state file automatically. Or initialize manually:
 
 ```bash
 python3 ~/scripts/issue_patrol.py \
-  --repos "Yesterday-AI/agentic-foundation Yesterday-AI/clawrag" \
+  --repos "Yesterday-AI/agentic-foundation Yesterday-AI/experts" \
   --state ~/memory/issue-patrol-state.json \
   --log ~/memory/issue-patrol-log.jsonl
 ```
@@ -123,7 +123,7 @@ Quick overview:
   "cycleCount": 0,
   "agentUser": "YyScotty",
   "repos": {
-    "Yesterday-AI/clawrag": {
+    "Yesterday-AI/experts": {
       "lastCheck": "2026-03-29T12:00:00Z",
       "issues": {
         "42": {
@@ -162,7 +162,7 @@ Every patrol run appends one JSON line to `memory/issue-patrol-log.jsonl`:
     "assignedToOthersQueue": 11
   },
   "changes": [
-    {"repo": "Yesterday-AI/clawrag", "issue": 42, "from": "newQueue", "to": "readyToImplementQueue"}
+    {"repo": "Yesterday-AI/experts", "issue": 42, "from": "newQueue", "to": "readyToImplementQueue"}
   ]
 }
 ```
@@ -171,7 +171,7 @@ Every patrol run appends one JSON line to `memory/issue-patrol-log.jsonl`:
 
 ```bash
 python3 scripts/issue_patrol.py \
-  --repos "Yesterday-AI/agentic-foundation Yesterday-AI/clawrag" \
+  --repos "Yesterday-AI/agentic-foundation Yesterday-AI/experts" \
   --state memory/issue-patrol-state.json \
   --log memory/issue-patrol-log.jsonl \
   --agent-user YyScotty

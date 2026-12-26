@@ -42,7 +42,7 @@ compatibility: >
 ### Phase 1: Understand the Issue
 
 ```bash
-REPO="Yesterday-AI/clawrag"
+REPO="Yesterday-AI/experts"
 ISSUE=42
 
 # Read the full issue

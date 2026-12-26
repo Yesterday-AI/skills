@@ -79,7 +79,6 @@ Wenn ein Agent nach seinem Projektstatus gefragt wird – egal ob durch einen an
 
 ## Integrations-Logik
 
-- **ClawRAG:** Das File wird regelmäßig indiziert, um teamübergreifende Abfragen zu ermöglichen ("Wer macht X?").
 - **Heartbeat:** Agenten prüfen dieses File in ihren Heartbeat-Zyklen, um Proaktivität zu steuern.
 - **Handover:** Bei Delegierung von Tasks wird die ID und der Status im Tracking beider beteiligter Agenten aktualisiert.
 - **Router:** Jeder Personal Assistant aggregiert die für seinen Human relevanten Trackings.

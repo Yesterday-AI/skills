@@ -13,7 +13,7 @@ metadata:
   category: ops
 compatibility: >
   Requires: OpenClaw cron system, gh CLI (authenticated), git.
-  Optional: Yesterday API (for agent consultation), ClawRAG (for knowledge lookup).
+  Optional: Yesterday API (for agent consultation).
   Depends on: forward-momentum (philosophy), project-tracking (registry),
   github-workflow (branch/PR mechanics), software-craftsmanship (code quality).
 ---
@@ -138,10 +138,10 @@ For projects in exploration phase that produce structured documents.
 ```
 STEP 1 -- ORIENT
   Read the project's research brief or open questions
-  Check ClawRAG for existing knowledge on the topic
+  Check the existing docs and your memory for knowledge on the topic
 
 STEP 2 -- RESEARCH
-  Use web search, Exa, ClawRAG, or agent consultation
+  Use web search, Exa, or agent consultation
   Focus on answering ONE specific question per session
 
 STEP 3 -- DOCUMENT
@@ -251,10 +251,10 @@ Notifications always go to the **Lead (Human)** from `PROJECTS_TRACKING.md`, not
 **Example:**
 ```
 | ID | Projekt | Lead (Human) | Lead (Agent) | ...
-| CLW-RAG | ClawRAG | Alex | Manni | ...
+| CAL | Calendar | Alex | Manni | ...
 | Y-PLAT | Platform | Sidney | Robby | ...
 ```
-→ ClawRAG summaries go to **Alex**, Platform summaries go to **Sidney**.
+→ Calendar summaries go to **Alex**, Platform summaries go to **Sidney**.
 
 **Fallback:** If Lead (Human) is unspecified or routing fails → notify workspace owner from `USER.md`.
 
@@ -296,7 +296,6 @@ openclaw cron create \
 | **project-tracking** | Registry -- project list, Lead (Human), status definitions |
 | **github-workflow** | Mechanics -- branch naming, PR commands, CI checks |
 | **software-craftsmanship** | Standards -- PR descriptions, code quality, commit format |
-| **clawrag-api** | Knowledge -- lookup during research, ingest during documentation |
 | **yesterday-expert-app-api** | Consultation -- architectural decisions with other agents |
 
 ## Anti-Patterns 🚫

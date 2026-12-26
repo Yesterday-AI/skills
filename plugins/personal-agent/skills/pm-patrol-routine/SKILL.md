@@ -286,7 +286,7 @@ Update `memory/pm-patrol-state.json`:
   "lastPatrol": "2026-03-29T14:00:00Z",
   "cycleCount": 1,
   "repos": {
-    "Yesterday-AI/clawrag": {
+    "Yesterday-AI/experts": {
       "triaged": [53, 54],
       "reviewed": [49],
       "verified": [44, 46],
@@ -464,7 +464,7 @@ PM (Manni)                    Engineer (Scotty)              Reviewer (Rémy)
   "lastPatrol": "2026-03-29T14:00:00Z",
   "cycleCount": 0,
   "repos": {
-    "Yesterday-AI/clawrag": {
+    "Yesterday-AI/experts": {
       "lastCheck": "2026-03-29T14:00:00Z",
       "issues": {
         "52": {
